@@ -12,6 +12,7 @@ The silent, captioned video displays outputs from actual CLI runs. See `evidence
 ## Learn more
 
 - Guide: [Back Up Ubuntu 24.04 and Test the Restore](https://mymindd.blogspot.com/2026/12/back-up-ubuntu-2404-and-test-restore.html)
+- Video: [How to Restore Ubuntu from a Backup (TechMindd)](https://youtu.be/-_ZKhHjnvDI)
 - More tutorials: [TechMindd on YouTube](https://www.youtube.com/channel/UCUYy2H-04Y4FblynNpCrC_w)
 
 ## Quick start (Ubuntu / Windows / macOS)
