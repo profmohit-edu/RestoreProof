@@ -9,6 +9,11 @@ File-level backup recovery verification for THREWS ODYSSEY 2026.
 [Watch or download the 55-second demo](demo/RestoreProof_Demo.mp4).
 
 The silent, captioned video displays outputs from actual CLI runs. See `evidence/video-run-log.json` for the commands, exit codes and reports used to make it.
+## Learn more
+
+- Guide: [Back Up Ubuntu 24.04 and Test the Restore](https://mymindd.blogspot.com/2026/12/back-up-ubuntu-2404-and-test-restore.html)
+- More tutorials: [TechMindd on YouTube](https://www.youtube.com/channel/UCUYy2H-04Y4FblynNpCrC_w)
+
 ## Quick start (Ubuntu / Windows / macOS)
 
 Requires Python 3.10 or later. No third-party Python packages, API keys, cloud account or internet connection are required for the application.
